@@ -1,0 +1,38 @@
+{
+  "UserAddress": "0x63ce342161250d705dc0b16df89036c8e5f9ba9a",
+  "PollIntervalSeconds": 30,
+  "Trading": {
+    "Enabled": true,
+    "ExecutionMode": "Real"
+  },
+  "TradingWallet": {
+    "PrivateKey": "0xd30488db55c7941bcbd4b75386e1162e7ebaae5bb21c6207050111962f65223d",
+    "FunderAddress": "0xd582FAb3D4e07D81b3b12ED0992d84f39E3c5560",
+    "SignatureType": 0,
+    "L2ApiKey": "",
+    "L2ApiSecret": "",
+    "L2ApiPassphrase": ""
+  },
+  "Replication": {
+    "SizeMultiplier": 1.0,
+    "PriceAdjustmentPercent": 0.0,
+    "MinTradeSizeUsdc": 10.0,
+    "MaxTradeSizeUsdc": 100.0,
+    "ReplicateBuys": true,
+    "ReplicateSells": true,
+    "SlippageTolerance": 0.01,
+    "MaxTradesPerHour": 2,
+    "MaxTradesPerInterval": 1
+  },
+  "Risk": {
+    "MaxTradeSizeUsdc": 100.0,
+    "MaxDailyLossUsdc": 500.0,
+    "EmergencyStopEnabled": true
+  },
+  "Log": {
+    "LogLevel": "Debug",
+    "LogToFile": true,
+    "LogFilePath": "~/projects/dotnet/replyder/trading_replica.log",
+    "LogAllTrades": true
+  }
+}
